@@ -25,8 +25,8 @@ Contributions are welcome! Feel free to file issues with suggested additions or 
 - [ILASS Research Data Download System](http://www.ilass.uci.edu/RDDS/Default.aspx)
 - [International Workshop on Measurement and Computation of Turbulent Flames](https://tnfworkshop.org/)
 - [JAXA DNS Database](https://jaxa-dns-database.jaxa.jp/)
-- [John Hopkins Turbulence Research Group database](https://engineering.jhu.edu/meneveau/#Data) (Prof. Charles Meneveau of Johns Hopkins University]
 - [Johns Hopkins Turbulence Database](https://turbulence.idies.jhu.edu/home)
+- [Johns Hopkins Turbulence Research Group database](https://engineering.jhu.edu/meneveau/#Data) (Prof. Charles Meneveau of Johns Hopkins University)
 - [Journals of Fluids Engineering Databank](https://scholar.lib.vt.edu/ejournals/JFE/data/JFE/)
 - [Kawai Lab DNS/LES Database](https://www.klab.mech.tohoku.ac.jp/database/index.html) (Prof. Soshi Kawai of Tohoku University)
 - [Laboratory for Turbulence and Complex Flow](https://web.archive.org/web/20210511201550/http://ltcf.mechse.illinois.edu/downloads.html) ([alternate](https://web.archive.org/web/20110205040438/http://ltcf.tam.uiuc.edu/downloads.html))
